@@ -4,3 +4,5 @@ models/*.fbx
 models/models.js
 # Local dev helpers
 .claude/
+# Embedded copy of assets/ for double-click use only (node tools/build-embed.js); the hosted site does not need it
+assets/embed.js
