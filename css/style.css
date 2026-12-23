@@ -80,6 +80,7 @@ body:not(.setup) #setup{transform:translateX(-104%);opacity:0;pointer-events:non
 #editor{position:fixed;left:0;top:0;bottom:0;width:var(--panel);z-index:12;background:rgba(9,15,36,.90);backdrop-filter:blur(18px);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:22px 24px calc(20px + var(--safeb))}
 #editor header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
 #editor h2{font-size:30px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.editing #setup{visibility:hidden}
 .edgrid{flex:1;overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(160,185,255,.25) transparent;margin-right:-8px;padding-right:8px}
 .ed{padding:11px 0;border-top:1px solid var(--line)}
 .ed:first-child{border:0}
