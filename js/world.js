@@ -168,7 +168,7 @@ function fx() {
 }
 W.confetti = (i, o, sp, cols, rain) => { const c = G.conf[i]; c.o.visible = true; c.u.t.value = 0; c.u.o.value.set(...o); c.u.sp.value.set(...sp); cols.forEach((k, j) => c.u.c.value[j].set(k)); c.u.rain.value = rain ? 1 : 0; };
 W.sparks = (side, k, ms) => { for (let i = 0; i < 10; i++) if (side === null || (side ? i >= 5 : i < 5)) { G.sparkTo[i] = k; (G.sparkEnd = G.sparkEnd || [])[i] = W.t + (ms || 1e9) / 1000 + (i % 5) * .07; } };
-W.flame = (ms = 700) => { G.flameEnd = W.t + ms / 1000; };
+W.flame = (ms = 700) => { G.flameEnd = W.t + ms / 1000; W.onFlame && W.onFlame(); };
 W.firework = (n, gap = 260) => { for (let i = 0; i < n; i++) G.fwQ.push(W.t + i * gap / 1000 * (.7 + Math.random() * .6)); };
 W.pad = (s, k, v) => { if (G.pads[s][k]) G.pads[s][k].to = v; }; W.padsReset = () => G.pads.flat().forEach(p => p.to = 0);
 
